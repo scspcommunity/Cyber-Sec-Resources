@@ -28,3 +28,4 @@
 * [OSINT Tools - TinEye](https://www.youtube.com/watch?v=QfQvPE22p0U&list=PL7yUP1guJz7fZNfZM-zkUieKSeA1TCG2S&index=7&t=0s)
 * [OSINT Tools - SpiderFoot](https://www.youtube.com/watch?v=NE9jrv59HQg&list=PL7yUP1guJz7fZNfZM-zkUieKSeA1TCG2S&index=8&t=0s)
 * [OSINT Tools - Metagoofil](https://www.youtube.com/watch?v=tnWYZns2OZI&list=PL7yUP1guJz7fZNfZM-zkUieKSeA1TCG2S&index=9&t=0s)
+* [Sliver C2: Guide to Listeners, Beacons, Implants and Armory](https://en.hackita.it/articoli/sliver/) — Practical guide to Sliver setup, listeners, implants, sessions and beacons, Armory, pivoting, OPSEC, detection, and cleanup in authorized red-team labs.
